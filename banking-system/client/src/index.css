@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E3A5F;
+  --color-primary-light: #2a4d7c;
+  --color-primary-dark: #12253f;
+  --color-secondary: #2E86AB;
+  --color-secondary-light: #3b9cc5;
+  --color-secondary-dark: #20627e;
+  --color-success: #27AE60;
+  --color-warning: #F39C12;
+  --color-danger: #E74C3C;
+  --color-background: #F4F6F9;
+  --color-sidebarBg: #1A2B45;
+
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-background text-gray-800 font-sans antialiased;
+}
+
+/* Custom scrollbars for Horizontally Scrollable Tables */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom smooth transition classes */
+.transition-all-300 {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
